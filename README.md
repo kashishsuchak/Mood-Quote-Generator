@@ -1,3 +1,5 @@
+## 🔗 Live Demo  
+[Click here to view]()
 # ✨ Mood-Based Quote Generator
 
 An interactive web application that generates quotes based on the user's mood.
