@@ -1,5 +1,5 @@
 ## 🔗 Live Demo  
-[Click here to view]()
+[Click here to view]( https://kashishsuchak.github.io/Mood-Quote-Generator/)
 # ✨ Mood-Based Quote Generator
 
 An interactive web application that generates quotes based on the user's mood.
