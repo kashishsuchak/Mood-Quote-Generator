@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Mood Quote Generator</title>
+
+<style>
+
+body{
+font-family: 'Segoe UI', sans-serif;
+background: linear-gradient(135deg,#ff9a9e,#fad0c4,#fad0c4,#a18cd1);
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+margin:0;
+}
+
+.container{
+backdrop-filter: blur(10px);
+background: rgba(255,255,255,0.2);
+padding:40px;
+border-radius:20px;
+width:420px;
+text-align:center;
+box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+h1{
+color:white;
+margin-bottom:20px;
+}
+
+button{
+
+padding:10px 15px;
+margin:6px;
+border:none;
+border-radius:20px;
+background:white;
+cursor:pointer;
+font-size:14px;
+transition:0.3s;
+
+}
+
+button:hover{
+transform:scale(1.1);
+background:#ffcad4;
+}
+
+#quote{
+margin-top:25px;
+font-size:18px;
+color:white;
+font-weight:500;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Mood Quote Generator</h1>
+
+<p style="color:white;">Choose your mood</p>
+
+<button onclick="showQuote('happy')">😊 Happy</button>
+<button onclick="showQuote('sad')">😔 Sad</button>
+<button onclick="showQuote('motivated')">🔥 Motivated</button>
+<button onclick="showQuote('calm')">🌿 Calm</button>
+<button onclick="showQuote('romantic')">💗 Romantic</button>
+<button onclick="showQuote('tired')">😴 Tired</button>
+<button onclick="showQuote('angry')">😤 Angry</button>
+<button onclick="showQuote('confident')">😎 Confident</button>
+
+<p id="quote"></p>
+
+</div>
+
+<script>
+
+function showQuote(mood){
+
+let quotes={
+
+happy:[
+"Smile more, life looks better that way.",
+"Joy hides in the smallest moments.",
+"Happiness looks good on you."
+],
+
+sad:[
+"This feeling will pass.",
+"You survived 100% of your bad days.",
+"Gentle days are coming."
+],
+
+motivated:[
+"Your future self is watching.",
+"Dream big, start small.",
+"Consistency beats talent."
+],
+
+calm:[
+"Slow down. Breathe.",
+"Peace begins with a quiet mind.",
+"Stillness is powerful."
+],
+
+romantic:[
+"Love makes ordinary moments magical.",
+"Some souls just understand each other.",
+"The best love stories are quiet."
+],
+
+tired:[
+"Rest is productive too.",
+"Pause. Recharge.",
+"You deserve a break."
+],
+
+angry:[
+"Breathe before reacting.",
+"Calm minds make better decisions.",
+"Peace is stronger than anger."
+],
+
+confident:[
+"You are capable of amazing things.",
+"Confidence looks powerful on you.",
+"Own your story."
+]
+
+}
+
+let moodQuotes=quotes[mood]
+
+let random=Math.floor(Math.random()*moodQuotes.length)
+
+document.getElementById("quote").innerText=moodQuotes[random]
+
+}
+
+</script>
+
+</body>
+
+</html>
